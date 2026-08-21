@@ -2,6 +2,10 @@
 
 A small Document Vault backend API built with Bun, TypeScript, GraphQL Yoga, PostgreSQL, and Prisma.
 
+## Demo
+
+[Watch the 5–10 minute implementation walkthrough](https://drive.google.com/file/d/1PYLnja1D1cdWI3-DM2hffZlrDmPvAkhH/view?usp=sharing)
+
 ## Tech Stack
 
 - Bun
