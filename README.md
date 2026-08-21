@@ -431,3 +431,17 @@ If this system were extended beyond the assignment, I would consider:
 - Observability and structured logging
 
 These are intentionally not implemented because they are outside the requested scope.
+## Continuous Integration
+
+GitHub Actions runs on pull requests targeting `main`.
+
+The CI workflow:
+
+1. Starts PostgreSQL 16
+2. Installs dependencies with Bun
+3. Generates Prisma Client
+4. Applies Prisma migrations
+5. Runs TypeScript type checking
+6. Runs the complete test suite
+
+This keeps the required checks reproducible before changes are merged.
